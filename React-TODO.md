@@ -1,9 +1,9 @@
-# Favicon
+# Favicon - gs
 
 # Assets
-### logo
-### nopes
-### dev bgs
+### logo - gs
+### nopes - gs
+### dev bgs - gs
 
 # Components
 ## Business
