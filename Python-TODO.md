@@ -7,7 +7,13 @@
 
 # Routes
 ### Business jzm
-### Review -jzm
+- get all business(done without name query) -jzm 
+- get business by curr user-jzm 
+### Review -jzm 
+- get reviews by business id -jzm 
+- create review by business id-jzm 
+- edit review -jzm 
+- delete review -jzm 
 ### Tag - gs
 ### User - a/a
 ### Auth - a/a
@@ -17,7 +23,7 @@
 ### Sign Up Form - gs
 ### Create Business Form - gs
 ### Tag Form - ss
-### Review Form - jzm
+### Review Form - jzm DONE
 
 # Seeds
 ### Tags - ad
