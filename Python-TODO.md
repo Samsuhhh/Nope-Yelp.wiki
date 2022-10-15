@@ -7,9 +7,9 @@
 
 # Routes
 ### Business jzm
-- get all business(done without name query) -jzm 
+- get all business(done without name query) -jzm WORKING
 - get business by curr user-jzm 
-- get business by id jzm
+- get business by id jzm WORKING
 - create business jzm
 - edit business jzm
 - delete business mzj
