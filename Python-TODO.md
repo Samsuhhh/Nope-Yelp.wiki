@@ -9,6 +9,7 @@
 ### Business jzm
 - get all business(done without name query) -jzm 
 - get business by curr user-jzm 
+- get business by id
 - create business jzm
 ### Review -jzm 
 - get reviews by business id -jzm 
