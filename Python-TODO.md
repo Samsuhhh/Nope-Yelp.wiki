@@ -12,6 +12,7 @@
 - get business by id jzm
 - create business jzm
 - edit business jzm
+- delete business mzj
 ### Review -jzm 
 - get reviews by business id -jzm 
 - create review by business id-jzm 
