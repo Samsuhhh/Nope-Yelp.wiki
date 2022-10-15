@@ -6,6 +6,7 @@
 ### dev bgs - gs
 
 # Components
+## Navigation
 ## Business
 ### Business Page 
 - All Businesses Page JZM
