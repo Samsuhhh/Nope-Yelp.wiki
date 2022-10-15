@@ -7,7 +7,7 @@
 
 # Components
 ## Business
-### Business Page
+### Business Page 
 ### Create/Update a Business Form
 ### User’s Businesses
 
