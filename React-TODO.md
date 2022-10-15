@@ -8,6 +8,8 @@
 # Components
 ## Business
 ### Business Page 
+- All Businesses Page JZM
+- Business Details Page
 ### Create/Update a Business Form
 ### User’s Businesses
 
