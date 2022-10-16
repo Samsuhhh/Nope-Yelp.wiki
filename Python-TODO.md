@@ -19,8 +19,8 @@
 - edit review -jzm 
 - delete review -jzm 
 ### Tag - gs
-### User - a/a
-### Auth - a/a
+### User - gs
+### Auth - gs
 
 # Forms
 ### Login Form - a/a
