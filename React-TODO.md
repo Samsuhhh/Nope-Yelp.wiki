@@ -10,7 +10,7 @@
 ## Business
 ### Business Page 
 - All Businesses Page JZM
-- Business Details Page
+- Business Details Page SS
 ### Create/Update a Business Form
 ### User’s Businesses
 
