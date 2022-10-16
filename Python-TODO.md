@@ -14,6 +14,7 @@
 - edit business jzm
 - delete business mzj
 ### Review -jzm 
+- get all reviews - gs
 - get reviews by business id -jzm 
 - create review by business id-jzm WORKING
 - edit review -jzm 
