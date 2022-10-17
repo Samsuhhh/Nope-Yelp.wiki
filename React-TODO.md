@@ -22,6 +22,6 @@
 
 # Store
 ### Session
-### Business SS
+### Business SS~part of 
 ### Reviews
 ### User
