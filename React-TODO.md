@@ -6,6 +6,10 @@
 ### dev bgs - gs
 
 # Components
+## HomePage
+- Slideshow user images - gs
+- Top nav bar
+- Recent activity
 ## Navigation
 ## Business
 ### Business Page 
