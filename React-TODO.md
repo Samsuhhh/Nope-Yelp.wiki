@@ -1,9 +1,10 @@
-# Favicon - gs
-
 # Assets
-### logo - gs
-### nopes - gs
-### dev bgs - gs
+- logo - gs
+- nopes - gs
+- dev bgs - gs
+- icons - gs
+- site imgs - gs
+- favicon - gs
 
 # Components
 ## HomePage
@@ -11,9 +12,13 @@
 - Top nav bar - gs
 - Recent activity - gs
 - Footer - gs
+
+
 ## Navigation - gs
 - Login page - gs
 - Sign up page - gs
+
+
 ## Business
 ### Business Page 
 - All Businesses Page JZM
