@@ -8,9 +8,10 @@
 # Components
 ## HomePage
 - Slideshow user images - gs
-- Top nav bar
-- Recent activity
-## Navigation
+- Top nav bar - gs
+- Recent activity - gs
+- Footer - gs
+## Navigation - gs
 ## Business
 ### Business Page 
 - All Businesses Page JZM
