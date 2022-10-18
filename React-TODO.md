@@ -12,6 +12,8 @@
 - Recent activity - gs
 - Footer - gs
 ## Navigation - gs
+- Login page
+- Sign up page
 ## Business
 ### Business Page 
 - All Businesses Page JZM
