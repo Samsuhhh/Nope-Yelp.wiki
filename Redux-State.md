@@ -5,27 +5,43 @@ store = {
     session: {},
 
     businesses: {
-        businessId: {
+        allBusinesses: {
+            [businessId]: {
+                businessData
+            }
+        },
+        singleBusiness: {
             businessData,
-            User: { userData },
-            BusinessImages: [businessImagesData],
-            Tags: [tagData]
+            BusinessImages: [],
+            Owner: {
+                ownerData,
+            },
+            Reviews: []
         }
     },
 
     reviews: {
-        reviewId: {
-            reviewData,
-            User: { userId: userData },
-            ReviewImages: [reviewImageData]
+        business: {
+            [reviewId]: {
+                reviewData,
+                Owner: {
+                    ownerData
+                },
+            }
+        },
+        allReviews: {
+            [reviewId]: {
+                reviewData,
+                Owner: {
+                    ownerData
+                }
+            },
+        },
+        user: {
+            [reviewId]: {
+                reviewData
+            }
         }
     },
-
-    user: {
-        userId: {
-            userData
-        }
-    }
 }
-
 ```
