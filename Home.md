@@ -16,4 +16,4 @@ Image of the database schema followed in the app.
 
 List of the user story and acceptance criteria for each feature.
 
-## [🚊 API Routes](https://github.com/samsuhhh/Nope-Yelp)
+## [🚊 API Routes](https://github.com/Samsuhhh/Nope-Yelp/wiki/API-Routes)
