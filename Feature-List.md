@@ -9,6 +9,7 @@
 | Recent Activity| ❌     | ✅    | ✅     | ❌    |
 | Google Maps    | ❌     | ✅    | ✅     | ❌    |
 | User Profile   | ❌     | ✅    | ❌     | ❌    |
+| Price Ranges   | ❌     | ✅    | ✅     | ❌    |
 
 ##
 
@@ -58,12 +59,16 @@
 - Edit existing tags on your business.
 - Display tags to your business.
 
+###  🆕 Recent Activity
+- Display recently made reviews on the front page.
+
+### 📍 Google Maps
+- Display a map of where searched businesses reside.
+
 ##
 
 ##  Stretch Goals
 
-###  🆕 Recent Activity
-- Display recently made reviews on the front page.
 
 ### 💢 Review Images
 - Allow users to post images with their reviews.
@@ -75,6 +80,4 @@
 - Allow users to upload photos of their business to their business page.
 - Allow users to upload photos for their reviews on a business page. 
 
-### 📍 Google Maps
-- Display a map of where searched businesses reside.
 
