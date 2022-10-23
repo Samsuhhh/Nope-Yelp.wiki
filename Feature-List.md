@@ -1,20 +1,23 @@
 | Features       | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
 | Businesses     | ✅     | ✅    | ✅     | ✅    |
+| Bus Images     | ✅     | ✅    | ❌     | ✅    |
 | Reviews        | ✅     | ✅    | ✅     | ✅    |
 | Users          | ✅     | ✅    | ❌     | ❌    |
 | Search         | ✅     | ✅    | ❌     | ❌    |
 | Tags           | ✅     | ✅    | ✅     | ❌    |
+| Recent Activity| ❌     | ✅    | ✅     | ❌    |
+| Google Maps    | ❌     | ✅    | ✅     | ❌    |
+| User Profile   | ❌     | ✅    | ❌     | ❌    |
 
 ##
 
 | Stretch goals  | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
-| Recent Activity| ❌    | ✅     | ❌     | ❌    |
 | Review Images  | ✅    | ✅     | ✅     | ✅    |
 | Amenities      | ✅    | ✅     | ✅     | ✅    |
 | AWS            | ✅    | ✅     | ❌     | ✅    |
-| Google Maps    | ❌    | ✅     | ✅     | ❌    |
+
 
 ##
 
